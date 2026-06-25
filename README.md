@@ -1,4 +1,4 @@
-# Java Console Projects
+# Java Console Projects 1
 
 Javaの基礎学習として作成したコンソールアプリケーション集です。
 クラス、配列、メソッド、条件分岐、繰り返し処理、探索、再帰などを使っています。
